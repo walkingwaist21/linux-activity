@@ -1,0 +1,270 @@
+1. ls command
+The ls command lists the content of a folder, including files and directories.
+Syntax:
+ls [options] [directory_or_path]
+Options:
+-R → list items inside subfolders
+-a → show hidden content
+2. pwd command
+The pwd command prints the full path of your current working directory.
+Syntax:
+pwd [options]
+Options:
+-L → prints shortcuts if available
+-P → prints exact canonical path
+3. cd command
+The cd command navigates between directories.
+Syntax:
+cd [path_or_directory]
+Shortcuts:
+cd ~ → home directory
+cd .. → move one directory up
+cd - → previous directory
+4. mkdir command
+The mkdir command creates one or more directories.
+Syntax:
+mkdir [options] directory_name1 directory_name2
+Option:
+-m → set permissions while creating directory
+5. rmdir command
+The rmdir command deletes empty directories.
+Syntax:
+rmdir [options] directory_name
+Option:
+-p → force deletion of parent directories if empty
+6. rm command
+The rm command deletes files and directories.
+Syntax:
+rm [options] file1 file2
+Options:
+-r → delete directories recursively
+-i → confirm before deletion
+-f → force delete without confirmation
+7. cp command
+The cp command copies files or directories.
+Syntax:
+cp [options] source target
+Option:
+-R → copy directories recursively
+8. mv command
+The mv command moves or renames files and directories.
+Syntax:
+mv source target
+9. touch command
+The touch command creates empty files.
+Syntax:
+touch [options] [file_name]
+10. file command
+The file command determines the type of a file.
+Syntax:
+file [file_name]
+11. zip and unzip commands
+zip compresses files into an archive, unzip extracts them.
+Syntax:
+zip [options] archive.zip files
+unzip [options] archive.zip
+12. tar command
+The tar command archives multiple files.
+Syntax:
+tar [options] archive.tar files
+Options:
+-c → create archive
+-x → extract
+-f → specify file name
+13. nano, vi, and jed commands
+These are text editors in Linux.
+Syntax:
+nano/vi/jed file_name
+14. cat command
+The cat command prints file content, concatenates files, or creates files.
+Syntax:
+cat file_name
+15. grep command
+The grep command searches patterns in files.
+Syntax:
+grep [options] keyword [file]
+16. sed command
+The sed command edits streams of text.
+Syntax:
+sed [options] 's/old/new/' file
+17. head command
+The head command prints the first few lines of a file.
+Syntax:
+head [options] file_name
+18. tail command
+The tail command prints the last few lines of a file.
+Syntax:
+tail [options] file_name
+19. awk command
+The awk command processes text using patterns and actions.
+Syntax:
+awk '/pattern/ { action }' file
+20. sort command
+The sort command arranges lines of a file.
+Syntax:
+sort [options] file_name
+21. cut command
+The cut command extracts sections of lines.
+Syntax:
+cut [options] file_name
+22. diff command
+The diff command compares two files.
+Syntax:
+diff file1 file2
+23. tee command
+The tee command writes output to both screen and a file.
+Syntax:
+command | tee [options] file_name
+24. locate command
+The locate command searches files by name using a database.
+Syntax:
+locate [options] keyword
+25. find command
+The find command searches files in directories.
+Syntax:
+find [path] [options] expression
+26. sudo command
+The sudo command runs commands with superuser privileges.
+Syntax:
+sudo [options] command
+27. su and whoami commands
+The su command switches user, whoami shows the current user.
+Syntax:
+su [username]
+whoami
+28. chmod command
+The chmod command changes file permissions.
+Syntax:
+chmod [options] mode file
+29. chown command
+The chown command changes file ownership.
+Syntax:
+chown [options] owner:group file
+30. useradd, passwd, and userdel commands
+These commands manage user accounts.
+Syntax:
+useradd [options] username
+passwd username
+userdel username
+31. df command
+The df command displays filesystem disk space usage.
+Syntax:
+df [options]
+32. du command
+The du command shows directory space usage.
+Syntax:
+du [options] directory
+33. top command
+The top command displays running processes.
+Syntax:
+top [options]
+34. htop command
+The htop command is an interactive process viewer.
+Syntax:
+htop [options]
+35. ps command
+The ps command displays information about processes.
+Syntax:
+ps [options]
+36. uname command
+The uname command prints system information.
+Syntax:
+uname [options]
+37. hostname command
+The hostname command shows or sets the system hostname.
+Syntax:
+hostname [options]
+38. time command
+The time command measures execution time of commands.
+Syntax:
+time command
+39. systemctl command
+The systemctl command manages system services.
+Syntax:
+systemctl [options] service
+40. watch command
+The watch command repeatedly runs a command.
+Syntax:
+watch [options] command
+41. jobs command
+The jobs command lists active jobs in the shell.
+Syntax:
+jobs [options]
+42. kill command
+The kill command terminates processes by ID.
+Syntax:
+kill [signal] PID
+43. shutdown command
+The shutdown command shuts down or restarts the system.
+Syntax:
+shutdown [options] [time] [message]
+44. ping command
+The ping command tests connectivity to a host.
+Syntax:
+ping [options] host
+45. wget command
+The wget command downloads files from the web.
+Syntax:
+wget [options] URL
+46. curl command
+The curl command transfers data from/to a server.
+Syntax:
+curl [options] URL
+47. scp command
+The scp command securely copies files between systems.
+Syntax:
+scp [options] source destination
+48. rsync command
+The rsync command synchronizes files and directories.
+Syntax:
+rsync [options] source destination
+49. ip command
+The ip command shows/manages network interfaces.
+Syntax:
+ip [options] object
+50. netstat command
+The netstat command shows network statistics.
+Syntax:
+netstat [options]
+51. traceroute command
+The traceroute command shows the route packets take.
+Syntax:
+traceroute [options] destination
+52. nslookup command
+The nslookup command queries DNS servers.
+Syntax:
+nslookup [options] domain
+53. dig command
+The dig command queries DNS records.
+Syntax:
+dig [options] name
+54. history command
+The history command shows previously executed commands.
+Syntax:
+history [options]
+55. man command
+The man command displays manual pages.
+Syntax:
+man [options] command
+56. echo command
+The echo command prints text or variables.
+Syntax:
+echo [options] text
+57. ln command
+The ln command creates links between files.
+Syntax:
+ln [options] target link_name
+58. alias and unalias command
+The alias command defines shortcuts, unalias removes them.
+Syntax:
+alias name='command'
+unalias name
+59. cal command
+The cal command displays a calendar.
+Syntax:
+cal [options] [month] [year]
+60. apt and dnf command
+The apt and dnf commands manage packages.
+Syntax:
+apt [options] subcommand
+dnf [options] subcommand
